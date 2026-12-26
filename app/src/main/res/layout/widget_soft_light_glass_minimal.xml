@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root_minimal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="4dp">
+
+    <!-- Date subtitle (Soft Light Glass 2-layer) -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Date scattering halo -->
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/clock_rounded_medium"
+            android:format12Hour="EEE, d MMM"
+            android:format24Hour="EEE, d MMM"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.02"
+            android:shadowColor="#66FFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="10"
+            android:textColor="#24FFFFFF"
+            android:textSize="17sp" />
+
+        <!-- Date translucent glass core -->
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/clock_rounded_medium"
+            android:format12Hour="EEE, d MMM"
+            android:format24Hour="EEE, d MMM"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.02"
+            android:shadowColor="#280B1C36"
+            android:shadowDx="0"
+            android:shadowDy="1.5"
+            android:shadowRadius="5"
+            android:textColor="#E6FFFFFF"
+            android:textSize="17sp" />
+    </FrameLayout>
+
+    <!-- Main Time Digits (Soft Light Glass 3-layer optical stack) -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Layer 1: Soft optical scattering bloom -->
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/clock_rounded_semibold"
+            android:fontFeatureSettings="tnum"
+            android:format12Hour="hh:mm"
+            android:format24Hour="HH:mm"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.01"
+            android:shadowColor="#8CFFFFFF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="24"
+            android:textColor="#20FFFFFF"
+            android:textSize="74sp" />
+
+        <!-- Layer 2: Ultra-subtle cool atmospheric depth for bright sky wallpapers -->
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/clock_rounded_semibold"
+            android:fontFeatureSettings="tnum"
+            android:format12Hour="hh:mm"
+            android:format24Hour="HH:mm"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.01"
+            android:shadowColor="#260A1E38"
+            android:shadowDx="0"
+            android:shadowDy="3"
+            android:shadowRadius="10"
+            android:textColor="#02FFFFFF"
+            android:textSize="74sp" />
+
+        <!-- Layer 3: Translucent milky soft glass core + top-left specular rim -->
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/clock_rounded_semibold"
+            android:fontFeatureSettings="tnum"
+            android:format12Hour="hh:mm"
+            android:format24Hour="HH:mm"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.01"
+            android:shadowColor="#B3FFFFFF"
+            android:shadowDx="-0.8"
+            android:shadowDy="-1.2"
+            android:shadowRadius="3"
+            android:textColor="#D4FFFFFF"
+            android:textSize="74sp" />
+    </FrameLayout>
+
+</LinearLayout>

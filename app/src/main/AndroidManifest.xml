@@ -8,18 +8,27 @@
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <receiver
-            android:name=".SoftLightGlassClockWidget"
-            android:exported="true">
+            android:name=".SoftLightGlassMinimalWidget"
+            android:exported="true"
+            android:label="Soft Light Glass (Minimal)">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="android.intent.action.TIME_SET" />
-                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
-                <action android:name="android.intent.action.DATE_CHANGED" />
-                <action android:name="com.namsky.softlightglass.ACTION_TICK" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
-                android:resource="@xml/soft_light_glass_clock_info" />
+                android:resource="@xml/soft_light_glass_minimal_info" />
+        </receiver>
+
+        <receiver
+            android:name=".SoftLightGlassCardWidget"
+            android:exported="true"
+            android:label="Soft Light Glass (Card)">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/soft_light_glass_card_info" />
         </receiver>
     </application>
 
