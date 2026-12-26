@@ -12,6 +12,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Fetch Rounded Font (Nunito SemiBold & Medium)
+        run: |
+          mkdir -p app/src/main/res/font
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/static/Nunito-SemiBold.ttf"             -o app/src/main/res/font/clock_rounded_semibold.ttf || true
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/static/Nunito-Medium.ttf"             -o app/src/main/res/font/clock_rounded_medium.ttf || true
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
